@@ -9,6 +9,25 @@ Quando retornar ao menu, o usuário notará a presença de outro botão: "Como s
 
 E, por fim, retornando novamente a tela de menu, o usuário quando acessar todas as páginas, terá a opção da tela *"Avalie nossa página"* para que assim possa avaliar por meio de *classificação por estrelas* (0 a 5) e quando salvar sua resposta, irá aparecer a mensagem *"Obrigado por avaliar"* e, logo, será direcionado novamente para a tela inicial - "Bem vindos".
 
+# Mapa de Navegação
+
+O mapa de navegação de um aplicativo é uma representação visual da estrutura e fluxo do aplicativo, mostrando como os diferentes telas ou seções se conectam umas às outras.
+
+<strong>Página Inicial</strong> <br>
+├── *Menu* <br>
+│   ├── Tela: Informações <br>
+│        * ├── Botão: Voltar à Página IniciaL <br>
+│        ... <br>
+│   ├── Tela: Unidades de CEs por região <br>
+│        * ├── Botão: Voltar à Página IniciaL <br>
+│         ... <br>
+│   ├── Tela: Como solicitar a carteitinha? <br>
+│        * ├── Botão: Voltar à Página IniciaL <br>
+│         ... <br>
+│   └── Tela: Avalie nosso app <br>
+│        * ├── Botão: Voltar à Página IniciaL <br>
+│         ... <br>
+
 # Proposta do aplicativo
 
 A proposta de um aplicativo sobre os Centros Esportivos (CEs) em São Paulo é fornecer uma plataforma informativa e interativa para os cidadãos da cidade, facilitando o acesso e o uso desses espaços públicos dedicados ao esporte e lazer. Dessa forma, ajuda a comunidade a se manter informada sobre as atividades e eventos nos CEs, além de contribuir para o fortalecimento da comunidade ao promover a integração social por meio do esporte e atividades físicas na sociedade atual.
