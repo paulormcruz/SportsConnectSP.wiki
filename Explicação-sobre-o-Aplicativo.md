@@ -17,16 +17,16 @@ O mapa de navegação de um aplicativo é uma representação visual da estrutur
 <strong>Página Inicial</strong> <br>
 ├── *Menu* <br>
 │   ├── Tela: Informações <br>
-│        * ├── Botão: Voltar à Página IniciaL <br>
+│        * ├── Botão: Voltar à Página Inicial <br>
 │        ... <br>
 │   ├── Tela: Unidades de CEs por região <br>
-│        * ├── Botão: Voltar à Página IniciaL <br>
+│        * ├── Botão: Voltar à Página Inicial <br>
 │         ... <br>
-│   ├── Tela: Como solicitar a carteitinha? <br>
-│        * ├── Botão: Voltar à Página IniciaL <br>
+│   ├── Tela: Como solicitar a carteirinha? <br>
+│        * ├── Botão: Voltar à Página Inicial <br>
 │         ... <br>
 │   └── Tela: Avalie nosso app <br>
-│        * ├── Botão: Voltar à Página IniciaL <br>
+│        * ├── Botão: Voltar à Página Inicial <br>
 │         ... <br>
 
 – Sobre o mapa de navegação, basicamente o usuário acessa a tela inicial e clica na barra de menu, onde vai ser direcionado para a tela de menu. Dessa forma, tem os tópicos que pode escolher, cada uma apresenta o tópico abordado e, quando o usuário acessar todas as telas do tópico escolhido volta automaticamente para a tela inicial e clica na barra de menu, onde vai ser direcionado para a tela de menu e acessa um outro tópico que quer ver. Assim por diante...
