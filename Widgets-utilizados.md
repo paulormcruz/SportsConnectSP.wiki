@@ -27,3 +27,52 @@ Abaixo esta o protótipo do aplicativo que foi concluído, marcando um marco sig
 ![12](https://github.com/paulormcruz/SportsConnect/assets/127450671/4c82a1e2-a257-4303-81fc-3814196363ca)
 ![13](https://github.com/paulormcruz/SportsConnect/assets/127450671/dce9cfd7-11fe-4ee6-a900-4a1412747c80)
 ![14](https://github.com/paulormcruz/SportsConnect/assets/127450671/9c19286d-b476-4beb-a467-6ad245a07403)
+
+# Especificação de cada widget usado
+
+IconButton 
+`import 'package:flutter/material.dart';
+
+/// Flutter code sample for [IconButton].
+
+void main() => runApp(const IconButtonExampleApp());
+
+class IconButtonExampleApp extends StatelessWidget {
+  const IconButtonExampleApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      home: Scaffold(
+        appBar: AppBar(title: const Text('IconButton Sample')),
+        body: const IconButtonExample(),
+      ),
+    );
+  }
+}
+
+class IconButtonExample extends StatelessWidget {
+  const IconButtonExample({super.key});
+
+  @override
+  @override
+  Widget build(BuildContext context) {
+    return Material(
+      color: Colors.white,
+      child: Center(
+        child: Ink(
+          decoration: const ShapeDecoration(
+            color: Colors.lightBlue,
+            shape: CircleBorder(),
+          ),
+          child: IconButton(
+            icon: const Icon(Icons.android),
+            color: Colors.white,
+            onPressed: () {},
+          ),
+        ),
+      ),
+    );
+  }
+}`
+
