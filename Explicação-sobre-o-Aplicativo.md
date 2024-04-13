@@ -7,7 +7,7 @@ Após explorar as informações gerais, o usuário retornará à tela de menu e 
 
 Quando retornar ao menu, o usuário notará a presença de outro botão: "Como solicitar a carteirinha?". Este botão direciona o usuário a uma explanação detalhada sobre o processo de solicitação da carteirinha, essencial para participar das atividades e aulas em qualquer Centro Esportivo (CE). Nesta tela, são fornecidos os *comandos* e *documentos necessários* para efetuar a solicitação da carteirinha. É importante destacar que essa interface é explicativa, combinando textos elucidativos com imagens ilustrativas para facilitar o entendimento do procedimento.
 
-E, por fim, retornando novamente a tela de menu, o usuário quando acessar todas as páginas, terá a opção da tela *"Avalie nossa página"* para que assim possa avaliar por meio de *classificação por estrelas* (0 a 5) e quando salvar sua resposta, irá aparecer a mensagem *"Obrigado por avaliar"* e, logo, será direcionado novamente para a tela inicial - "Bem vindos".
+E, por fim, retornando novamente a tela de menu, o usuário quando acessar todas as páginas, terá a opção da tela *"Avalie nossa página"* para que assim possa avaliar por meio de *classificação por estrelas* (0 a 5) e quando salvar sua resposta, irá aparecer a mensagem *"Obrigado por avaliar"* e, logo, será direcionado novamente para a tela de boas-vindas.
 * Obs.: Vale ressaltar que o usuário pode escolher o tópico/sessão que quer ver primeiro, mas se seguir a ordem acima será mais útil para entendimento e compreensão do conteúdo do aplicativo.
 
 # Mapa de Navegação
