@@ -12,6 +12,6 @@
 # Protótipo
 
 <p float="left">
- <img src="![image](https://github.com/paulormcruz/SportsConnect/assets/127450671/16ff57c5-a615-4af0-9514-f8455b5646ad)" width="200" />
- <img src="https://user-images.githubusercontent.com/105131652/186226781-c57b7eca-b9b8-44fd-9439-05f1383bd079.jpg" width="200" /> 
+ <img src="![1](https://github.com/paulormcruz/SportsConnect/assets/127450671/84c7e5e3-eddd-41ce-8c23-1496472622dc)" width="200" />
+ <img src="" width="200" /> 
 </p>
