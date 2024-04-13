@@ -11,7 +11,7 @@
 
 # Protótipo
 
-Abaixo esta o protótipo do aplicativo que foi concluído, marcando um marco significativo no desenvolvimento. Este protótipo oferece uma visão inicial do que está por vir, com muitas características semelhantes às planejadas. No entanto, reconhecemos que ajustes podem ser necessários no futuro para melhor atender às necessidades dos usuários e às demandas do mercado, e caso necessário, pode haver algumas mudanças, caso necesário.
+Abaixo esta o protótipo do aplicativo que foi concluído, marcando um marco significativo no desenvolvimento. Este protótipo oferece uma visão inicial do que está por vir, com muitas características semelhantes às planejadas. No entanto, reconhecemos que ajustes podem ser necessários no futuro para melhor atender às necessidades dos usuários e às demandas do mercado, e caso necessário, pode haver algumas mudanças.
 
 ![1](https://github.com/paulormcruz/SportsConnect/assets/127450671/84c7e5e3-eddd-41ce-8c23-1496472622dc)
 ![2](https://github.com/paulormcruz/SportsConnect/assets/127450671/c9db062e-a2ed-493b-8595-5f9f1ad94341)
