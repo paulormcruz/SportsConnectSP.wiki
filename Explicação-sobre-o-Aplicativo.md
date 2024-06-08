@@ -7,7 +7,7 @@ Após explorar as informações gerais, o usuário retornará à tela de menu e 
 
 Quando retornar ao menu, o usuário notará a presença de outro botão: "Como solicitar a carteirinha?". Este botão direciona o usuário a uma explanação detalhada sobre o processo de solicitação da carteirinha, essencial para participar das atividades e aulas em qualquer Centro Esportivo (CE). Nesta tela, são fornecidos os *comandos* e *documentos necessários* para efetuar a solicitação da carteirinha. É importante destacar que essa interface é explicativa, combinando textos elucidativos com imagens ilustrativas para facilitar o entendimento do procedimento.
 
-E, por fim, retornando novamente a tela de menu, o usuário quando acessar todas as páginas, terá a opção da tela *"Avalie nosso app"* para que assim possa avaliar por meio de *classificação por estrelas* (0 a 5) e quando salvar sua resposta, irá aparecer a mensagem *"Obrigado por avaliar"* e, logo, será direcionado novamente para a tela de boas-vindas.
+E, por fim, retornando novamente a tela de menu, o usuário quando acessar todas as páginas, terá a opção da tela *"Feedback"*, uma vez que, o usuário poderá preencher os dados com nome, e-mail e o texto com o feedback, logo enviará (botão: Enviar). Depois, na próxima tela, aparecerá todas as informações colocadas por esse usuário. Como segurança, o usuário deverá apertar agora no botão Confirmar, para confirmação, e se está ciente com o feedback dado.
 * Obs.: Vale ressaltar que o usuário pode escolher o tópico/sessão que quer ver primeiro, mas se seguir a ordem acima será mais útil para entendimento e compreensão do conteúdo do aplicativo.
 
 # Mapa de Navegação
@@ -25,7 +25,7 @@ O mapa de navegação de um aplicativo é uma representação visual da estrutur
 │   ├── Tela: Como solicitar a carteirinha? <br>
 │        * ├── Botão: Voltar à Tela de boas-vindas <br>
 │         ... <br>
-│   └── Tela: Avalie nosso app <br>
+│   └── Tela: Feedback <br>
 │        * ├── Botão: Voltar à Tela de boas-vindas <br>
 │         ... <br>
 
