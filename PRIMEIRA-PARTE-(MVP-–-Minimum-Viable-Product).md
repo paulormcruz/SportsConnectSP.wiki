@@ -6,5 +6,4 @@ MVP é a sigla em inglês para Minimum Viable Product - ou Produto Mínimo Viáv
 
 Neste primeiro momento, o desenvolvimento das telas do aplicativo: 
 * Tela de boas-vindas;
-* Tela/Barra de menu;
-* Tela de Avalie nosso app.
+* Tela/Barra de menu.
