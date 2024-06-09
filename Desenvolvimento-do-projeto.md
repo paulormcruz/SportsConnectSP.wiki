@@ -22,3 +22,6 @@ Nesta segunda parte, foi feito a página de Feedback.
 
 #  Vídeo FINAL (teste de navegação + ação): 
 
+[VÍDEO (PARTE 1 e 2).webm](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/23786c6f-71a4-44c6-8c75-77bd77851600)
+
+
