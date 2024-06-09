@@ -7,26 +7,29 @@
 | Informações | Estática e Dinâmica | Text; Image; IconButton; Container; GestureDetector; Card.
 | Unidades de CEs por região  | Dinâmica | Text; GestureDetector; IconButton; Image; CarouselSlider.
 | Como solicitar a carteirinha  | Estática | Text; Image; IconButton; Container.
-| Avalie nosso app | Dinâmica | Text; Image; IconButton; ElevatedButton; SizedBox; Container; Row; GestureDetector; Column; SnackBar.
+| Avalie nosso app | Dinâmica | Text; TextFormField; TextButton; ElevatedButton; Navigator; RichText; SizedBox; AlertDialog; SnackBar.
 
 # Protótipo
 
 Abaixo esta o protótipo do aplicativo que foi concluído, marcando um marco significativo no desenvolvimento. Este protótipo oferece uma visão inicial do que está por vir, com muitas características semelhantes às planejadas. No entanto, reconhecemos que ajustes podem ser necessários no futuro para melhor atender às necessidades dos usuários e às demandas do mercado, e caso necessário, pode haver algumas mudanças.
 
-![1](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/9d84df5f-764f-4f5b-a65b-6389d88485d2)
-![2](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/60e50ae4-2a6c-40bb-9124-018a8ebc3519)
-![3](https://github.com/paulormcruz/SportsConnect/assets/127450671/5eed4c5a-b8eb-4f5c-befc-129e1e6f74f3)
-![4](https://github.com/paulormcruz/SportsConnect/assets/127450671/db2e7ea1-25be-452c-bffb-694a725a9d84)
-![5](https://github.com/paulormcruz/SportsConnect/assets/127450671/fac67498-2fd2-4245-9d28-e7cdba196037)
-![6](https://github.com/paulormcruz/SportsConnect/assets/127450671/60fa4588-940c-4b90-8296-00ca59b696da)
-![7](https://github.com/paulormcruz/SportsConnect/assets/127450671/ebfe5f52-e4eb-455c-b4f1-b663c83881ea)
-![8](https://github.com/paulormcruz/SportsConnect/assets/127450671/287f3503-d967-4141-8a69-6e6fb5156c63)
-![9](https://github.com/paulormcruz/SportsConnect/assets/127450671/b6ae6348-3c0c-45bb-9b2f-0a471f65d3ed)
-![10](https://github.com/paulormcruz/SportsConnect/assets/127450671/5643ee3c-bb9e-4f48-8c1a-0dcb48cf3f98)
-![11](https://github.com/paulormcruz/SportsConnect/assets/127450671/60703b4d-0233-4efe-97e0-95e7edee4b70)
-![12](https://github.com/paulormcruz/SportsConnect/assets/127450671/4c82a1e2-a257-4303-81fc-3814196363ca)
-![13](https://github.com/paulormcruz/SportsConnect/assets/127450671/dce9cfd7-11fe-4ee6-a900-4a1412747c80)
-![14](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/a2d732bf-ae16-4523-8ac6-cbc1968fe18c)
+![1](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/fbab5f9b-e940-47dd-bbf1-69fbb4abe11a)
+![2](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/7b96cad2-7cc9-4ad4-bd4a-27a935b1e62d)
+![3](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/a9fb5818-b4ac-4f68-905a-214c15e53736)
+![4](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/b11c6527-ea59-46ef-9f1d-ba936555f599)
+![5](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/d8a92ac9-6623-4cd6-8f48-e65d3a784b5c)
+![6](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/65bc0d5c-bfb6-49d6-bcf5-7137898c8b17)
+![7](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/ce44f31d-58bb-402d-87fa-7586f591f3e4)
+![8](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/e86a0740-debe-4485-94b1-27fee6bf42b6)
+![9](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/e0961b6d-c511-4047-83a7-c22a8d517a67)
+![10](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/1c1fb2a6-6350-48c2-99a0-a3e2fc0fa699)
+![11](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/b601fad1-1b42-42a9-bf4e-8956bf5a1517)
+![12](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/8cfdd52e-be20-4f50-bcb0-121cb6d13d3b)
+![13](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/a14e9c32-d333-45a1-a019-eaca98ff337a)
+![14](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/b0b4b9ea-d25a-4a14-a18a-7c4ad2a03647)
+![15](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/764bac52-4432-4c9f-9e7f-a7f89bbb1a7c)
+![16](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/dd8f292f-7784-4ac5-9abe-9b6e66723738)
+![17](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/a977489d-651d-431e-8001-7ecfeb0ef429)
 
 # Especificação de cada widget usado
 ### Stack (Código)
@@ -324,123 +327,4 @@ CarouselSlider(
     );
   }).toList(),
 )
-```
-### ElevatedButton (Código)
-```
-class ElevatedButtonExampleApp extends StatelessWidget {
-  const ElevatedButtonExampleApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      home: Scaffold(
-        appBar: AppBar(title: const Text('ElevatedButton Sample')),
-        body: const ElevatedButtonExample(),
-      ),
-    );
-  }
-}
-
-class ElevatedButtonExample extends StatefulWidget {
-  const ElevatedButtonExample({super.key});
-
-  @override
-  State<ElevatedButtonExample> createState() => _ElevatedButtonExampleState();
-}
-
-class _ElevatedButtonExampleState extends State<ElevatedButtonExample> {
-  @override
-  Widget build(BuildContext context) {
-    final ButtonStyle style =
-        ElevatedButton.styleFrom(textStyle: const TextStyle(fontSize: 20));
-
-    return Center(
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: <Widget>[
-          ElevatedButton(
-            style: style,
-            onPressed: null,
-            child: const Text('Disabled'),
-          ),
-          const SizedBox(height: 30),
-          ElevatedButton(
-            style: style,
-            onPressed: () {},
-            child: const Text('Enabled'),
-          ),
-        ],
-      ),
-    );
-  }
-}
-```
-### SizedBox (Código)
-```
-const SizedBox(
-  width: 200.0,
-  height: 300.0,
-  child: Card(child: Text('Hello World!')),
-)
-```
-### Row (Código)
-```
-const Row(
-  children: <Widget>[
-    Expanded(
-      child: Text('Deliver features faster', textAlign: TextAlign.center),
-    ),
-    Expanded(
-      child: Text('Craft beautiful UIs', textAlign: TextAlign.center),
-    ),
-    Expanded(
-      child: FittedBox(
-        child: FlutterLogo(),
-      ),
-    ),
-  ],
-)
-```
-### SnackBar (Código)
-```
-Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'SnackBar Demo',
-      home: Scaffold(
-        appBar: AppBar(
-          title: const Text('SnackBar Demo'),
-        ),
-        body: const SnackBarPage(),
-      ),
-    );
-  }
-}
-
-class SnackBarPage extends StatelessWidget {
-  const SnackBarPage({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Center(
-      child: ElevatedButton(
-        onPressed: () {
-          final snackBar = SnackBar(
-            content: const Text('Yay! A SnackBar!'),
-            action: SnackBarAction(
-              label: 'Undo',
-              onPressed: () {
-                // Some code to undo the change.
-              },
-            ),
-          );
-
-          // Find the ScaffoldMessenger in the widget tree
-          // and use it to show a SnackBar.
-          ScaffoldMessenger.of(context).showSnackBar(snackBar);
-        },
-        child: const Text('Show SnackBar'),
-      ),
-    );
-  }
-}
 ```
