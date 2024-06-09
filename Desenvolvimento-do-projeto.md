@@ -1,4 +1,4 @@
-# PARTE 1 (Telas feitas: boas-vindas, barra de menu; avaliar nosso app.)
+# PARTE 1 (Telas feitas: boas-vindas, barra de menu.)
 
 Nesta primeira parte, foi feito as páginas Iniciais como, por exemplo, a tela de boas-vindas e barra de menu.
 
@@ -20,7 +20,7 @@ Nesta segunda parte, foi feito a página de Feedback.
 
 ![image](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/56ea8a31-7cec-486a-919d-6848faf1981a)
 
-#  Vídeo FINAL (teste de navegação + ação): 
+#  Vídeo FINAL (PARTE 1 E 2 - JUNTAS) – (teste de navegação + ação): 
 
 [VÍDEO (PARTE 1 e 2).webm](https://github.com/paulormcruz/SportsConnectSP/assets/127450671/23786c6f-71a4-44c6-8c75-77bd77851600)
 
