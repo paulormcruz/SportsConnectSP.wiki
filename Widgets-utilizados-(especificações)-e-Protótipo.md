@@ -328,3 +328,131 @@ CarouselSlider(
   }).toList(),
 )
 ```
+### TextFormField
+```
+TextFormField(
+  decoration: const InputDecoration(
+    icon: Icon(Icons.person),
+    hintText: 'What do people call you?',
+    labelText: 'Name *',
+  ),
+  onSaved: (String? value) {
+    // This optional block of code can be used to run
+    // code when the user saves the form.
+  },
+  validator: (String? value) {
+    return (value != null && value.contains('@')) ? 'Do not use the @ char.' : null;
+  },
+)
+```
+### TextButton
+```
+TextButton(
+  onPressed: () {},
+  child: const Text("Click Here"),
+),
+```
+### ElevatedButton
+```
+ElevatedButton(
+        child: const Text('Raised Button'),
+        
+      ),
+onPressed: () => Navigator.of(context)
+            .push(MaterialPageRoute(builder: (context) => const NewScreen())),
+```
+### Navigator
+```
+Navigator.push(context, MaterialPageRoute<void>(
+  builder: (BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(title: const Text('My Page')),
+      body: Center(
+        child: TextButton(
+          child: const Text('POP'),
+          onPressed: () {
+            Navigator.pop(context);
+          },
+        ),
+      ),
+    );
+  },
+));
+```
+### RichText
+```
+RichText(
+  text: TextSpan(
+    text: 'Hello ',
+    style: DefaultTextStyle.of(context).style,
+    children: const <TextSpan>[
+      TextSpan(text: 'bold', style: TextStyle(fontWeight: FontWeight.bold)),
+      TextSpan(text: ' world!'),
+    ],
+  ),
+)
+```
+### SizedBox
+```
+const SizedBox(
+  width: 200.0,
+  height: 300.0,
+  child: Card(child: Text('Hello World!')),
+)
+```
+### AlertDialog
+```
+Future<void> _showMyDialog() async {
+  return showDialog<void>(
+    context: context,
+    barrierDismissible: false, // user must tap button!
+    builder: (BuildContext context) {
+      return AlertDialog(
+        title: const Text('AlertDialog Title'),
+        content: const SingleChildScrollView(
+          child: ListBody(
+            children: <Widget>[
+              Text('This is a demo alert dialog.'),
+              Text('Would you like to approve of this message?'),
+            ],
+          ),
+        ),
+        actions: <Widget>[
+          TextButton(
+            child: const Text('Approve'),
+            onPressed: () {
+              Navigator.of(context).pop();
+            },
+          ),
+        ],
+      );
+    },
+  );
+}
+```
+### SnackBar
+```
+class SnackBarPage extends StatelessWidget {
+  @override
+  Widget build(BuildContext context) {
+    return Center(
+      child: RaisedButton(
+        onPressed: () {
+          final snackBar = SnackBar(
+            content: Text('Voilá! Um SnackBar!'),
+            action: SnackBarAction(
+              label: 'Desfazer',
+              onPressed: () {
+                // código para desfazer a ação!
+              },
+            ),
+          );
+          // Encontra o Scaffold na árvore de widgets
+          // e o usa para exibir o SnackBar!
+          Scaffold.of(context).showSnackBar(snackBar);
+        },
+        child: Text('Exibir SnackBar'),
+      ),
+    );
+  }
+```
