@@ -7,7 +7,7 @@
 | Informações | Estática e Dinâmica | Text; Image; IconButton; Container; GestureDetector; Card.
 | Unidades de CEs por região  | Dinâmica | Text; GestureDetector; IconButton; Image; CarouselSlider.
 | Como solicitar a carteirinha  | Estática | Text; Image; IconButton; Container.
-| Avalie nosso app | Dinâmica | Text; TextFormField; TextButton; ElevatedButton; Navigator; RichText; SizedBox; AlertDialog; SnackBar.
+| Feedback | Dinâmica | Text; TextFormField; TextButton; ElevatedButton; Navigator; RichText; SizedBox; AlertDialog; SnackBar.
 
 # Protótipo
 
