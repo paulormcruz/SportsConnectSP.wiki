@@ -30,8 +30,10 @@ O mapa de navegação de um aplicativo é uma representação visual da estrutur
 │        * ├── Botão: Voltar à Tela de boas-vindas <br>
 │         ... <br>
 
-– Sobre o mapa de navegação, basicamente o usuário acessa a tela inicial e clica na barra de menu, onde vai ser direcionado para a tela de menu. Dessa forma, tem os tópicos que pode escolher, cada uma apresenta o tópico abordado e, quando o usuário acessar todas as telas do tópico escolhido volta automaticamente para a tela inicial e clica na barra de menu, onde vai ser direcionado para a tela de menu e acessa um outro tópico que quer ver. Assim por diante...
+<p align="justify">
+– Sobre o mapa de navegação, basicamente o usuário acessa a tela inicial e clica na barra de menu, onde vai ser direcionado para a tela de menu. Dessa forma, tem os tópicos que pode escolher, cada uma apresenta o tópico abordado e, quando o usuário acessar todas as telas do tópico escolhido volta automaticamente para a tela inicial e clica na barra de menu, onde vai ser direcionado para a tela de menu e acessa um outro tópico que quer ver. Assim por diante... </p>
 
 # Proposta do aplicativo
 
-A proposta de um aplicativo sobre os Centros Esportivos (CEs) em São Paulo é fornecer uma plataforma informativa e interativa para os cidadãos da cidade, facilitando o acesso e o uso desses espaços públicos dedicados ao esporte e lazer. Dessa forma, ajuda a comunidade a se manter informada sobre as atividades e eventos nos CEs, além de contribuir para o fortalecimento da comunidade ao promover a integração social por meio do esporte e atividades físicas na sociedade atual.
+<p align="justify">
+A proposta de um aplicativo sobre os Centros Esportivos (CEs) em São Paulo é fornecer uma plataforma informativa e interativa para os cidadãos da cidade, facilitando o acesso e o uso desses espaços públicos dedicados ao esporte e lazer. Dessa forma, ajuda a comunidade a se manter informada sobre as atividades e eventos nos CEs, além de contribuir para o fortalecimento da comunidade ao promover a integração social por meio do esporte e atividades físicas na sociedade atual. </p>
