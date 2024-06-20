@@ -1,4 +1,4 @@
-## Sies usados para informações do APP
+## Sites usados para informações do APP
 
 https://www.prefeitura.sp.gov.br/cidade/secretarias/esportes/centros_esportivos/index.php?p=8001
 
@@ -16,7 +16,7 @@ https://www.capital.sp.gov.br/w/noticia/centros-esportivos-od
 
 https://www.prefeitura.sp.gov.br/cidade/secretarias/esportes/noticias/?p=341788
 
-## Sies usados no desenvolvimento dos códigos do APP
+## Sites usados no desenvolvimento dos códigos do APP
 
 https://api.flutter.dev/flutter/widgets/Stack-class.html
 
