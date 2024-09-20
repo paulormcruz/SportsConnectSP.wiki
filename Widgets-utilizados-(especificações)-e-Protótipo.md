@@ -5,7 +5,6 @@
 | Boas-vindas | Estática  | Text; Image; DecoratedBox; Stack.
 | Menu  | Estática | Image; Text; Drawer; ListView; ListTile; Container.
 | Informações | Estática e Dinâmica | Text; Image; IconButton; Container; GestureDetector; Card.
-| Unidades de CEs por região  | Dinâmica | Text; GestureDetector; IconButton; Image; CarouselSlider.
 | Como solicitar a carteirinha  | Estática | Text; Image; IconButton; Container.
 | Feedback | Dinâmica | Text; TextFormField; TextButton; ElevatedButton; Navigator; RichText; SizedBox; AlertDialog; SnackBar.
 
@@ -307,26 +306,6 @@ class CardExample extends StatelessWidget {
     );
   }
 }
-```
-### CarouselSlider (Código)
-```
-CarouselSlider(
-  options: CarouselOptions(height: 400.0),
-  items: [1,2,3,4,5].map((i) {
-    return Builder(
-      builder: (BuildContext context) {
-        return Container(
-          width: MediaQuery.of(context).size.width,
-          margin: EdgeInsets.symmetric(horizontal: 5.0),
-          decoration: BoxDecoration(
-            color: Colors.amber
-          ),
-          child: Text('text $i', style: TextStyle(fontSize: 16.0),)
-        );
-      },
-    );
-  }).toList(),
-)
 ```
 ### TextFormField (Código)
 ```
