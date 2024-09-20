@@ -40,8 +40,6 @@ https://api.flutter.dev/flutter/widgets/GestureDetector-class.html
 
 https://api.flutter.dev/flutter/material/Card-class.html
 
-https://pub.dev/packages/carousel_slider
-
 https://api.flutter.dev/flutter/material/TextFormField-class.html
 
 https://www.geeksforgeeks.org/flutter-textbutton-widget/
